@@ -5,3 +5,8 @@ Be sure to test these thoroughly prior to using them in real life.
 ## Registry analysis
 
 [Hash Run Key Binaries](https://gist.github.com/scudette/dc5f142adc628d5f21f5e56d500d7935)
+
+
+## Hashes
+
+[Windows.Services.Hashes - Hash binaries of installed services](https://gist.github.com/scudette/bb642ef1a03ceed0c73b6b2031b22696)
