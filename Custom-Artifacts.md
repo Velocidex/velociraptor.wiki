@@ -12,3 +12,6 @@ Be sure to test these thoroughly prior to using them in real life.
 
 [Windows.Services.Hashes - Hash binaries of installed services](https://gist.github.com/scudette/bb642ef1a03ceed0c73b6b2031b22696)
 
+## VSS
+
+[Query the available Volume Shadows](https://github.com/CarlosCajigas/VelociraptorVQLs/blob/master/Custom.Windows.System.QueryVSS.yaml)
