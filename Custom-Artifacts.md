@@ -17,3 +17,6 @@ Be sure to test these thoroughly prior to using them in real life.
 [Query the available Volume Shadows](https://github.com/CarlosCajigas/VelociraptorVQLs/blob/master/Custom.Windows.System.QueryVSS.yaml)
 
 [Query and then Upload a file from a Volume Shadow](https://github.com/CarlosCajigas/VelociraptorVQLs/blob/master/Custom.Windows.System.QueryVSSUpload.yaml)
+
+## Event logs
+[Yara scan for relevant event logs](https://gist.github.com/scudette/b58a2ac2b4890bd18eedfcd900c244a7)
