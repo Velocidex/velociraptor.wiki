@@ -20,3 +20,7 @@ Be sure to test these thoroughly prior to using them in real life.
 
 ## Event logs
 [Yara scan for relevant event logs](https://gist.github.com/scudette/b58a2ac2b4890bd18eedfcd900c244a7)
+
+## Stand alone triage
+In this configuration, Velociraptor can be made to automatically run and collect all needed files when double clicked.
+[Uploader with memory acquisition](https://gist.github.com/scudette/6dfa5a528d43f8df1f13bae5a78862a0)
