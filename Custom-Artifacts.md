@@ -24,3 +24,7 @@ Be sure to test these thoroughly prior to using them in real life.
 ## Stand alone triage
 In this configuration, Velociraptor can be made to automatically run and collect all needed files when double clicked.
 [Uploader with memory acquisition](https://gist.github.com/scudette/6dfa5a528d43f8df1f13bae5a78862a0)
+
+## Server Event Artifacts
+
+[Label clients containing a username](https://gist.github.com/scudette/1ad7c6847e17e6e26a93664a92bfabd9)
