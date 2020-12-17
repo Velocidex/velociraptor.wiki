@@ -33,6 +33,9 @@ In this configuration, Velociraptor can be made to automatically run and collect
 
 [Send a Slack message when a username appears](https://gist.github.com/scudette/3a32abd19350c8fe3368661c4278869d)
 
+[Create an alert in TheHive when an artifact returns a result](https://gist.github.com/weslambert/6c5a8a9e419d034d59990234f5bf4281)
+
+
 ## Server admin and management
 
 These artifacts can be run from the "Server Artifacts" screen. Collecting them performs 
