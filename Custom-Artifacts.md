@@ -31,6 +31,8 @@ In this configuration, Velociraptor can be made to automatically run and collect
 
 [Label clients containing a username](https://gist.github.com/scudette/1ad7c6847e17e6e26a93664a92bfabd9)
 
+[Send a Slack message when a username appears](https://gist.github.com/scudette/3a32abd19350c8fe3368661c4278869d)
+
 ## Server admin and management
 
 These artifacts can be run from the "Server Artifacts" screen. Collecting them performs 
