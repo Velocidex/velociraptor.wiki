@@ -35,6 +35,7 @@ In this configuration, Velociraptor can be made to automatically run and collect
 
 [Create an alert in TheHive when an artifact returns a result](https://gist.github.com/weslambert/6c5a8a9e419d034d59990234f5bf4281)
 
+[Auto-load updated artifacts from disk](https://gist.github.com/predictiple/a130149b400b73815ab712f5c5b0de70)
 
 ## Server admin and management
 
