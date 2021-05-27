@@ -8,6 +8,8 @@ Be sure to test these thoroughly prior to using them in real life.
 
 [Process Creation Tracking EventID 4688](https://github.com/CarlosCajigas/VelociraptorVQLs/blob/master/Custom.Windows.EventLogs.ProcessCreation.yaml)
 
+[MUI Cache](https://gist.github.com/Satharus/262e77c04cf166578e649ee69bd34fdd)
+
 ## Hashes
 
 [Windows.Services.Hashes - Hash binaries of installed services](https://gist.github.com/scudette/bb642ef1a03ceed0c73b6b2031b22696)
