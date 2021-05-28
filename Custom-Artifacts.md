@@ -10,6 +10,8 @@ Be sure to test these thoroughly prior to using them in real life.
 
 [MUI Cache](https://gist.github.com/Satharus/262e77c04cf166578e649ee69bd34fdd)
 
+[Shell Bags - via SBECmd](https://gist.github.com/eduardomcm/6462afbbd3171a745b3b84bec342bb4e)
+
 ## Hashes
 
 [Windows.Services.Hashes - Hash binaries of installed services](https://gist.github.com/scudette/bb642ef1a03ceed0c73b6b2031b22696)
