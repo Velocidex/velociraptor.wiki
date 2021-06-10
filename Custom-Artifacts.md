@@ -10,7 +10,7 @@ Be sure to test these thoroughly prior to using them in real life.
 
 [MUI Cache](https://gist.github.com/Satharus/262e77c04cf166578e649ee69bd34fdd)
 
-[Shell Bags - via SBECmd](https://gist.github.com/eduardomcm/6462afbbd3171a745b3b84bec342bb4e)
+[JumpLists - via Eric Zimmerman's JLECmd](https://gist.github.com/eduardomcm/310304d9197df1a94bc8c0de082499f3)
 
 ## Hashes
 
